@@ -1,3 +1,13 @@
+h2 {
+  font-family: "Crimson Text", serif;
+  font-weight: 600;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 60px;
+  color: #5a3d2b;
+  text-align: center;
+}
+
 .favorites-container {
   max-width: 1200px;
   margin: 0 auto;
@@ -13,4 +23,18 @@
   text-align: center;
   font-style: italic;
   color: #666;
+}
+
+.alert {
+  font-size: 16px;
+  font-family: "Noto Serif", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  text-align: center;
+
+  background-color: #e5781e;
+  border: transparent;
+  color: #ffffff;
 }
