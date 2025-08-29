@@ -1,0 +1,16 @@
+.favorites-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.favorites-title {
+  text-align: center;
+  color: #b22222;
+  margin-bottom: 30px;
+}
+
+.no-favorites {
+  text-align: center;
+  font-style: italic;
+  color: #666;
+}

@@ -1,0 +1,61 @@
+.card-title {
+  font-family: "Crimson Text", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 28px;
+  font-weight: bold;
+  color: #5a3d2b;
+}
+
+.card-text {
+  font-size: 14px;
+  font-family: "Noto Serif", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+.card {
+  border-radius: 10px;
+  transition: transform 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  object-fit: cover;
+  height: 180px;
+}
+
+.btn {
+  background-color: #e5781e;
+  border-color: transparent;
+  border-radius: 20px;
+
+  font-family: "Crimson Text", serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.btn:hover {
+  background-color: #fbba00;
+  border-color: transparent;
+  border-radius: 20px;
+
+  font-family: "Crimson Text", serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 18px;
+  font-weight: bold;
+  color: #5a3d2b;
+}
